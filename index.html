@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapTravel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :focus-visible {
+            outline: 3px solid #d946ef;
+            outline-offset: 2px;
+        }
+        .form-input:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #d946ef;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#86198f',
+                        'brand-secondary': '#d946ef',
+                        'neutral-light': '#f8fafc',
+                        'neutral-medium': '#e2e8f0',
+                        'neutral-dark': '#334155',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-neutral-light text-neutral-dark font-sans antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-brand-primary">SnapTravel</a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#beneficios" class="text-gray-600 hover:text-brand-secondary transition-colors">Benefícios</a>
+                <a href="#como-funciona" class="text-gray-600 hover:text-brand-secondary transition-colors">Como Funciona</a>
+                <a href="#preco" class="text-gray-600 hover:text-brand-secondary transition-colors">Preço</a>
+                <a href="#contato" class="bg-brand-primary text-white px-4 py-2 rounded-md hover:bg-brand-secondary transition-colors shadow">Testar grátis por 14 dias</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#beneficios" class="block py-2 text-gray-600 hover:text-brand-secondary">Benefícios</a>
+            <a href="#como-funciona" class="block py-2 text-gray-600 hover:text-brand-secondary">Como Funciona</a>
+            <a href="#preco" class="block py-2 text-gray-600 hover:text-brand-secondary">Preço</a>
+            <a href="#contato" class="block mt-2 bg-brand-primary text-white text-center px-4 py-2 rounded-md hover:bg-brand-secondary shadow">Testar grátis por 14 dias</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="container mx-auto px-6 py-20 md:py-32">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-brand-primary leading-tight">Venda mais pelo WhatsApp</h1>
+                    <p class="mt-4 text-lg text-gray-600">A primeira plataforma de inteligência artificial para Agências de Viagem. </br>Automatize suas conversas e reservas com clientes.</p>
+                    <div class="mt-8 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                        <a href="#contato" class="bg-brand-primary text-white px-8 py-3 rounded-md font-semibold hover:bg-brand-secondary transition-transform transform hover:scale-105 shadow-lg">Testar grátis por 14 dias</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="auto-wpp.jpg" alt="SnapTravel" loading="lazy" class="rounded-lg shadow-xl mx-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="beneficios" class="bg-white py-20 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary">Sua agência no piloto automático</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Benefit 1 -->
+                    <div class="bg-white p-8 border border-neutral-medium rounded-lg shadow-sm hover:shadow-xl hover:border-brand-secondary focus-within:shadow-xl focus-within:border-brand-secondary transition-all duration-300">
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">Resposta automática 24h</h3>
+                        <p class="text-gray-600">Seus clientes recebem respostas instantâneas no WhatsApp, a qualquer hora do dia.</p>
+                    </div>
+                    <!-- Benefit 2 -->
+                    <div class="bg-white p-8 border border-neutral-medium rounded-lg shadow-sm hover:shadow-xl hover:border-brand-secondary focus-within:shadow-xl focus-within:border-brand-secondary transition-all duration-300">
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">Menos erros e retrabalho</h3>
+                        <p class="text-gray-600">Diga adeus às planilhas e evite erros manuais no agendamento de viagens.</p>
+                    </div>
+                    <!-- Benefit 3 -->
+                    <div class="bg-white p-8 border border-neutral-medium rounded-lg shadow-sm hover:shadow-xl hover:border-brand-secondary focus-within:shadow-xl focus-within:border-brand-secondary transition-all duration-300">
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">Confirmações em 1 clique</h3>
+                        <p class="text-gray-600">Envie confirmações e lembretes de viagem de forma automática e profissional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works Section -->
+        <section id="como-funciona" class="py-20 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary">Como funciona</h2>
+                    <p class="mt-2 text-gray-500">Em 3 passos simples, sua agência de viagens entra no futuro.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <!-- Step 1 -->
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-fuchsia-100 text-brand-secondary mb-4 mx-auto">
+                            <span class="text-3xl font-bold">1</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">Cliente chama no WhatsApp</h3>
+                        <p class="text-gray-600">Seu cliente inicia a conversa no número de WhatsApp que você já utiliza.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-fuchsia-100 text-brand-secondary mb-4 mx-auto">
+                            <span class="text-3xl font-bold">2</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">O sistema qualifica</h3>
+                        <p class="text-gray-600">Nossa IA pergunta sobre o destino, passeio, datas e preferências do cliente.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-fuchsia-100 text-brand-secondary mb-4 mx-auto">
+                            <span class="text-3xl font-bold">3</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-neutral-dark mb-2">Você recebe a reserva</h3>
+                        <p class="text-gray-600">A reserva confirmada aparece automaticamente no seu painel de controle.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Section -->
+        <section class="bg-white py-20 md:py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold text-brand-primary">O que as agências dizem</h2>
+                <blockquote class="mt-8 max-w-3xl mx-auto">
+                    <p class="text-xl text-gray-600 leading-relaxed">"Reduzi 70% do tempo operacional com vendas. Meus clientes estão mais felizes e agora eu tenho mais tempo para focar em vender mais pacotes."</p>
+                    <footer class="mt-4">
+                        <cite class="font-semibold text-neutral-dark">- Joana Silva, Agência Viajar Bem (Recife, PE)</cite>
+                    </footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="preco" class="py-20 md:py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-primary">Preço simples e transparente</h2>
+                <div class="mt-8 max-w-md mx-auto bg-white p-8 rounded-lg shadow-xl border border-neutral-medium">
+                    <p class="text-4xl font-extrabold text-neutral-dark">R$97<span class="text-lg font-normal">/mês</span></p>
+                    <p class="mt-4 text-gray-600">Plano único com todos os recursos. </br> Teste grátis por 14 dias!</p></br>
+                    <p class="mt-2 text-sm text-gray-500">Sem cartão no teste. Cancele quando quiser.</p>
+                    <a href="#contato" class="mt-8 block w-full bg-brand-primary text-white px-8 py-3 rounded-md font-semibold hover:bg-brand-secondary transition-colors shadow-lg">Quero testar grátis</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="contato" class="bg-white py-20 md:py-24">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary">Pronto para automatizar sua agência?</h2>
+                    <p class="mt-4 text-gray-600">Preencha o formulário e comece seu teste gratuito de 14 dias. Sem compromisso.</p>
+                </div>
+                <form id="contact-form" class="grid grid-cols-1 gap-6" novalidate>
+                    <div>
+                        <label for="nome" class="block text-sm font-medium text-gray-700 mb-1">Nome</label>
+                        <input type="text" id="nome" name="nome" required class="form-input block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-brand-secondary focus:border-brand-secondary transition">
+                        <p class="text-red-500 text-sm mt-1 hidden" data-validation-for="nome">Campo obrigatório.</p>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" name="email" required class="form-input block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-brand-secondary focus:border-brand-secondary transition">
+                        <p class="text-red-500 text-sm mt-1 hidden" data-validation-for="email">Por favor, insira um email válido.</p>
+                    </div>
+                    <div>
+                        <label for="whatsapp" class="block text-sm font-medium text-gray-700 mb-1">WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="(DDD) 9XXXX-XXXX" required class="form-input block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-brand-secondary focus:border-brand-secondary transition">
+                        <p class="text-red-500 text-sm mt-1 hidden" data-validation-for="whatsapp">Campo obrigatório.</p>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="w-full md:w-auto bg-brand-primary text-white px-12 py-3 rounded-md font-semibold hover:bg-brand-secondary transition-transform transform hover:scale-105 shadow-lg">Quero testar grátis</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-dark text-white">
+        <div class="container mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <p class="text-sm">&copy; <span id="current-year"></span> SnapTravel. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Dynamic year for footer
+            const currentYearSpan = document.getElementById('current-year');
+            currentYearSpan.textContent = new Date().getFullYear();
+
+            // Contact form submission
+            const form = document.getElementById('contact-form');
+            const submitButton = form.querySelector('button[type="submit"]');
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                
+                let isValid = true;
+                const inputs = form.querySelectorAll('[required]');
+                
+                inputs.forEach(input => {
+                    const validationMessage = document.querySelector(`[data-validation-for="${input.name}"]`);
+                    let inputValid = true;
+
+                    if (input.type === 'checkbox') {
+                        inputValid = input.checked;
+                    } else if (input.type === 'email') {
+                        inputValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value);
+                    } else {
+                        inputValid = input.value.trim() !== '';
+                    }
+
+                    if (!inputValid) {
+                        isValid = false;
+                        input.setAttribute('aria-invalid', 'true');
+                        input.classList.add('border-red-500');
+                        if(validationMessage) validationMessage.classList.remove('hidden');
+                    } else {
+                        input.setAttribute('aria-invalid', 'false');
+                        input.classList.remove('border-red-500');
+                        if(validationMessage) validationMessage.classList.add('hidden');
+                    }
+                });
+
+                if (isValid) {
+                    const originalButtonText = submitButton.innerHTML;
+                    submitButton.disabled = true;
+                    submitButton.innerHTML = '<span class="animate-pulse">Enviando...</span>';
+
+                    const formData = new FormData(form);
+                    const data = Object.fromEntries(formData.entries());
+                    
+                    fetch('/api/contato', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(data),
+                    })
+                    .then(response => {
+                        if (!response.ok) {
+                            return response.json().then(err => { throw new Error(err.message) });
+                        }
+                        return response.json();
+                    })
+                    .then(result => {
+                        alert('Mensagem enviada com sucesso! Em breve entraremos em contato.');
+                        form.reset();
+                        inputs.forEach(input => {
+                            input.setAttribute('aria-invalid', 'false');
+                            input.classList.remove('border-red-500');
+                            const validationMessage = document.querySelector(`[data-validation-for="${input.name}"]`);
+                            if(validationMessage) validationMessage.classList.add('hidden');
+                        });
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        alert(`Ocorreu um erro: ${error.message || 'Tente novamente mais tarde.'}`);
+                    })
+                    .finally(() => {
+                        submitButton.disabled = false;
+                        submitButton.innerHTML = originalButtonText;
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

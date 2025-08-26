@@ -1,0 +1,5 @@
+# Dependencies
+/node_modules
+/apoio
+# Environment variables
+.env
