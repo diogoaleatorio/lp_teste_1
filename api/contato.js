@@ -48,7 +48,7 @@ module.exports = async (req, res) => {
             replyTo: email,
             subject: `Nova mensagem de ${nome}`,
             html: `
-                <h2>Nova Mensagem do Site</h2>
+                <h2>Nova Mensagem do Snaptravel</h2>
                 <p><strong>Nome:</strong> ${nome}</p>
                 <p><strong>Email:</strong> ${email}</p>
                 <p><strong>WhatsApp:</strong> ${whatsapp}</p>
